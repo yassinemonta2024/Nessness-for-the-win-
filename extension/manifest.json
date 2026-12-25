@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Nessness for the win",
+  "version": "2.8.2",
+  "background": {
+    "service_worker": "once-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://essths.studrz.com/securite/phrase-fantome",
+        "https://essths.studrz.com/securite/phrase-fantome/"
+      ],
+      "js": [
+        "bulletin.js",
+        "once.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "nativeMessaging"
+  ]
+}
